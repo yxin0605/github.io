@@ -1,0 +1,293 @@
+/* 文化渊源页（二级页）样式 */
+.culture-header {
+    padding: 40px 0;
+    background-color: #fff;
+    margin-bottom: 30px;
+}
+
+.culture-header p {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #666;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* 时间线样式 */
+.history-section {
+    padding: 40px 0;
+    /* 减少上下内边距 */
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    margin: 30px 0 60px;
+    /* 减少底部外边距 */
+}
+
+.timeline {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 10px 0;
+    /* 减少上下内边距 */
+}
+
+.timeline::after {
+    content: '';
+    position: absolute;
+    width: 4px;
+    /* 减细线的宽度 */
+    background-color: #D2B48C;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -2px;
+    /* 配合线宽调整 */
+    border-radius: 3px;
+}
+
+.timeline-item {
+    padding: 10px 30px;
+    /* 减少左右内边距 */
+    position: relative;
+    width: 50%;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+    /* 减少项目间距 */
+}
+
+.timeline-item:nth-child(odd) {
+    left: 0;
+}
+
+.timeline-item:nth-child(even) {
+    left: 50%;
+}
+
+.timeline-item::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    /* 减小节点大小 */
+    height: 20px;
+    background-color: #8B4513;
+    border: 3px solid #fff;
+    /* 减薄边框 */
+    border-radius: 50%;
+    top: 18px;
+    /* 微调位置 */
+    z-index: 1;
+    box-shadow: 0 0 0 3px rgba(139, 69, 19, 0.2);
+    /* 减小阴影 */
+}
+
+.timeline-item:nth-child(odd)::after {
+    right: -12px;
+    /* 调整位置 */
+}
+
+.timeline-item:nth-child(even)::after {
+    left: -12px;
+    /* 调整位置 */
+}
+
+.timeline-content {
+    padding: 20px;
+    /* 减少内边距 */
+    background-color: #f8f5f0;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    /* 减小阴影 */
+    transition: transform 0.3s;
+}
+
+.timeline-content:hover {
+    transform: translateY(-3px);
+    /* 减小悬浮效果 */
+}
+
+.timeline-year {
+    font-weight: bold;
+    color: #8B4513;
+    font-size: 1.4rem;
+    /* 稍减字体大小 */
+    margin-bottom: 10px;
+    /* 减少间距 */
+}
+
+.timeline-img {
+    width: 100%;
+    height: 160px;
+    /* 减小图片高度 */
+    border-radius: 4px;
+    overflow: hidden;
+    margin: 10px 0;
+    /* 减少图片上下间距 */
+}
+
+.timeline-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 文化价值样式 */
+.value-section {
+    padding: 50px 0;
+    /* 减少上下内边距 */
+}
+
+.value-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    /* 减少网格间距 */
+}
+
+.value-card {
+    background-color: #fff;
+    padding: 25px;
+    /* 减少内边距 */
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.value-card h3 {
+    color: #6d3510;
+    font-size: 1.3rem;
+    /* 稍减字体大小 */
+    margin-bottom: 15px;
+    /* 减少间距 */
+    display: flex;
+    align-items: center;
+}
+
+.value-card h3::before {
+    content: '';
+    width: 8px;
+    height: 24px;
+    background-color: #8B4513;
+    margin-right: 10px;
+    border-radius: 4px;
+}
+
+/* 故事详情页（三级页）样式 */
+.story-detail {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    padding: 40px;
+    /* 减少内边距 */
+    margin: 30px 0 60px;
+    /* 减少底部外边距 */
+}
+
+.story-header {
+    text-align: center;
+    margin-bottom: 30px;
+    /* 减少间距 */
+}
+
+.story-header h1 {
+    font-size: 2.2rem;
+    /* 稍减字体大小 */
+    color: #8B4513;
+    margin-bottom: 10px;
+    /* 减少间距 */
+}
+
+.story-meta {
+    color: #666;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    /* 减少间距 */
+}
+
+.story-img {
+    width: 100%;
+    height: 350px;
+    /* 减小图片高度 */
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 20px 0;
+    /* 减少间距 */
+}
+
+.story-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.story-content p {
+    font-size: 1.1rem;
+    /* 稍减字体大小 */
+    margin-bottom: 20px;
+    /* 减少段落间距 */
+    text-indent: 2em;
+}
+
+.story-quote {
+    border-left: 4px solid #8B4513;
+    padding: 15px;
+    /* 减少内边距 */
+    background-color: #f8f5f0;
+    margin: 20px 0;
+    /* 减少间距 */
+    font-style: italic;
+    color: #6d3510;
+    font-size: 1.1rem;
+    /* 稍减字体大小 */
+}
+
+/* 文化页面响应式调整 */
+@media (max-width: 768px) {
+    .timeline::after {
+        left: 28px;
+        /* 调整线的位置 */
+    }
+
+    .timeline-item {
+        width: 100%;
+        padding-left: 60px;
+        /* 减少左内边距 */
+        padding-right: 20px;
+        /* 减少右内边距 */
+        margin-bottom: 10px;
+        /* 进一步减少移动端间距 */
+    }
+
+    .timeline-item:nth-child(even) {
+        left: 0;
+    }
+
+    .timeline-item:nth-child(odd)::after,
+    .timeline-item:nth-child(even)::after {
+        left: 15px;
+        /* 调整节点位置 */
+    }
+
+    .timeline-content {
+        padding: 15px;
+        /* 进一步减少移动端内边距 */
+    }
+
+    .timeline-img {
+        height: 140px;
+        /* 移动端图片更小 */
+    }
+
+    .value-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .story-detail {
+        padding: 25px;
+        /* 减少移动端内边距 */
+    }
+
+    .story-img {
+        height: 220px;
+        /* 移动端故事图片更小 */
+    }
+}

@@ -1,0 +1,198 @@
+/* 首页 Banner 样式 */
+.banner {
+    position: relative;
+    height: 580px;
+    overflow: hidden;
+    border-bottom: 5px solid #D2B48C;
+}
+
+.banner-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.85);
+    transition: opacity 0.5s;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+    text-shadow: 0 3px 15px rgba(0, 0, 0, 0.6);
+    z-index: 2;
+}
+
+.banner-text h1 {
+    font-size: 4rem;
+    margin-bottom: 25px;
+    letter-spacing: 3px;
+}
+
+.banner-text p {
+    font-size: 1.4rem;
+    margin-bottom: 40px;
+    max-width: 700px;
+    line-height: 1.6;
+}
+
+/* 核心亮点样式 */
+.highlight-section {
+    padding: 80px 0;
+    background-color: #fff;
+}
+
+.highlight-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.highlight-card {
+    text-align: center;
+    padding: 30px;
+    background-color: #f8f5f0;
+    border-radius: 8px;
+    transition: all 0.5s;
+    border: 1px solid #eee;
+}
+
+.highlight-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.highlight-icon {
+    font-size: 3rem;
+    color: #8B4513;
+    margin-bottom: 20px;
+}
+
+.highlight-card h3 {
+    color: #6d3510;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+/* 文化简介样式 */
+.intro-section {
+    padding: 80px 0;
+}
+
+.intro-content {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.intro-img {
+    flex: 1;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.intro-img img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    transition: transform 0.8s;
+}
+
+.intro-img:hover img {
+    transform: scale(1.05);
+}
+
+.intro-text {
+    flex: 1;
+}
+
+.intro-text p {
+    font-size: 1.15rem;
+    margin-bottom: 25px;
+    text-indent: 2em;
+}
+
+/* 工艺预览样式 */
+.craft-preview {
+    padding: 80px 0;
+    background-color: #f8f5f0;
+}
+
+.craft-preview-content {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.craft-text {
+    flex: 1;
+}
+
+.craft-img {
+    flex: 1;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.craft-img img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.craft-list {
+    margin: 20px 0;
+    list-style: none;
+}
+
+.craft-list li {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+}
+
+.craft-list li::before {
+    content: '✓';
+    color: #8B4513;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* 首页响应式调整 */
+@media (max-width: 1024px) {
+    .highlight-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .intro-content,
+    .craft-preview-content {
+        flex-direction: column;
+    }
+
+    .banner-text h1 {
+        font-size: 3.2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .highlight-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .banner {
+        height: 450px;
+    }
+
+    .banner-text h1 {
+        font-size: 2.5rem;
+    }
+
+    .banner-text p {
+        font-size: 1.2rem;
+    }
+}

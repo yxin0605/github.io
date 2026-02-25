@@ -1,0 +1,211 @@
+/* 制作工艺页（二级页）样式 */
+.craft-intro {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.craft-intro p {
+    font-size: 1.15rem;
+    max-width: 800px;
+    margin: 0 auto;
+    color: #666;
+}
+
+/* 工艺列表样式 */
+.craft-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    margin-bottom: 80px;
+}
+
+.craft-card {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s;
+}
+
+.craft-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.craft-card-img {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.craft-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.craft-card:hover .craft-card-img img {
+    transform: scale(1.05);
+}
+
+.craft-card-content {
+    padding: 30px;
+}
+
+.craft-card-content h3 {
+    color: #8B4513;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.craft-card-content h3::before {
+    content: '';
+    width: 6px;
+    height: 20px;
+    background-color: #8B4513;
+    margin-right: 10px;
+    border-radius: 3px;
+}
+
+.craft-card-content p {
+    font-size: 1.05rem;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* 工艺特点样式 */
+.craft-feature {
+    background-color: #fff;
+    padding: 60px 40px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 80px;
+}
+
+.feature-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.feature-item {
+    text-align: center;
+    padding: 20px;
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    color: #8B4513;
+    margin-bottom: 15px;
+}
+
+.feature-item h4 {
+    color: #6d3510;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+/* 工艺步骤详情页（三级页）样式 */
+.craft-detail-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.craft-detail-header h1 {
+    font-size: 2.5rem;
+    color: #8B4513;
+    margin-bottom: 15px;
+}
+
+.craft-detail-header p {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.process-list {
+    max-width: 900px;
+    margin: 0 auto 80px;
+}
+
+.process-step {
+    margin-bottom: 60px;
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.step-number {
+    width: 60px;
+    height: 60px;
+    background-color: #8B4513;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    flex-shrink: 0;
+    margin-top: 10px;
+}
+
+.step-content {
+    flex: 1;
+}
+
+.step-content h3 {
+    color: #8B4513;
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+}
+
+.step-content p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: #666;
+}
+
+.step-img {
+    width: 100%;
+    height: 300px;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+.step-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 工艺页面响应式调整 */
+@media (max-width: 768px) {
+    .craft-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-list {
+        grid-template-columns: 1fr;
+    }
+
+    .process-step {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .step-img {
+        height: 200px;
+    }
+}
